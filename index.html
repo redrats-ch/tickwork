@@ -3,20 +3,179 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Tickwork</title>
+<meta name="robots" content="noindex">
+<title>Tickwork, harmonic MIDI step sequencer</title>
+<meta name="description" content="A harmonic MIDI step sequencer for iPad, iPhone and Mac, with an AUv3 MIDI plugin.">
 <style>
-body{margin:0;font:17px/1.6 -apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;color:#1d1d1f;background:#fff}
-main{max-width:680px;margin:0 auto;padding:96px 24px}
-h1{font-size:44px;margin:0 0 12px}
-a{color:#0a58ca}
-@media (prefers-color-scheme:dark){body{background:#111;color:#eee}a{color:#7ab4ff}}
+body{margin:0}
+a{color:#111114}a:hover{color:#5b5b66}
+img{max-width:100%}
+.feat:focus-visible{outline:2px solid #f59e0b;outline-offset:2px}
 </style>
 </head>
 <body>
-<main>
-<h1>Tickwork</h1>
-<p>A harmonic MIDI sequencer for iPhone, iPad and Mac, with an AUv3 MIDI plug-in. Coming soon.</p>
-<p><a href="privacy/">Privacy Policy</a> · <a href="mailto:redrats.ch@gmail.com">Contact</a></p>
-</main>
+<div style="background: #ffffff; color: #111114; font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', system-ui, sans-serif; font-size: 17px; line-height: 1.5; -webkit-font-smoothing: antialiased">
+
+<header style="max-width: 1200px; margin: 0 auto; padding: 20px 24px; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px">
+<a href="#top" style="display: flex; align-items: center; gap: 10px; text-decoration: none; font-weight: 700; font-size: 18px; letter-spacing: -0.01em">
+<svg width="28" height="20" viewBox="0 0 328 232" aria-hidden="true"><g fill="#d9d9de"><rect x="0" y="48" width="40" height="40" rx="10"/><rect x="48" y="48" width="40" height="40" rx="10"/><rect x="96" y="48" width="40" height="40" rx="10"/><rect x="192" y="48" width="40" height="40" rx="10"/><rect x="240" y="48" width="40" height="40" rx="10"/><rect x="288" y="48" width="40" height="40" rx="10"/><rect x="0" y="96" width="40" height="40" rx="10"/><rect x="48" y="96" width="40" height="40" rx="10"/><rect x="96" y="96" width="40" height="40" rx="10"/><rect x="192" y="96" width="40" height="40" rx="10"/><rect x="240" y="96" width="40" height="40" rx="10"/><rect x="288" y="96" width="40" height="40" rx="10"/><rect x="0" y="144" width="40" height="40" rx="10"/><rect x="48" y="144" width="40" height="40" rx="10"/><rect x="96" y="144" width="40" height="40" rx="10"/><rect x="192" y="144" width="40" height="40" rx="10"/><rect x="240" y="144" width="40" height="40" rx="10"/><rect x="288" y="144" width="40" height="40" rx="10"/><rect x="0" y="192" width="40" height="40" rx="10"/><rect x="48" y="192" width="40" height="40" rx="10"/><rect x="96" y="192" width="40" height="40" rx="10"/><rect x="192" y="192" width="40" height="40" rx="10"/><rect x="240" y="192" width="40" height="40" rx="10"/><rect x="288" y="192" width="40" height="40" rx="10"/></g><g fill="#f59e0b"><rect x="0" y="0" width="40" height="40" rx="10"/><rect x="48" y="0" width="40" height="40" rx="10"/><rect x="96" y="0" width="40" height="40" rx="10"/><rect x="144" y="0" width="40" height="40" rx="10"/><rect x="192" y="0" width="40" height="40" rx="10"/><rect x="240" y="0" width="40" height="40" rx="10"/><rect x="288" y="0" width="40" height="40" rx="10"/></g><rect x="144" y="48" width="40" height="40" rx="10" fill="#38bdf8"/><rect x="144" y="96" width="40" height="40" rx="10" fill="#a3e635"/><rect x="144" y="144" width="40" height="40" rx="10" fill="#f472b6"/><rect x="144" y="192" width="40" height="40" rx="10" fill="#a78bfa"/></svg>
+Tickwork</a>
+<nav aria-label="Sections" style="display: flex; flex-wrap: wrap; gap: 4px 22px; font-size: 15px">
+<a href="#features" style="text-decoration: none; color: #5b5b66">Features</a>
+<a href="#platforms" style="text-decoration: none; color: #5b5b66">Where it runs</a>
+<a href="#faq" style="text-decoration: none; color: #5b5b66">FAQ</a>
+</nav>
+</header>
+
+<section id="top" style="max-width: 1200px; margin: 0 auto; padding: 32px 24px 72px; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; gap: 48px">
+<div style="flex: 1 1 360px; min-width: 0; display: flex; flex-direction: column; gap: 22px">
+<p style="margin: 0; font-size: 15px; font-weight: 600; color: #5b5b66">Harmonic MIDI step sequencer · AUv3</p>
+<h1 style="margin: 0; font-size: clamp(38px, 5vw, 60px); line-height: 1.04; letter-spacing: -0.035em; font-weight: 700">Easy by design. Deep by choice.</h1>
+<p style="margin: 0; font-size: 19px; color: #5b5b66; max-width: 470px">A harmonic MIDI step sequencer. Steps store scale degrees, not pitches: change a chord and the bass, pad, arp and two leads move with it, out to your synths, drum machines and DAW.</p>
+<div style="display: flex; flex-direction: column; gap: 10px; align-items: flex-start">
+<a href="mailto:redrats.ch@gmail.com?subject=Tickwork%20beta" style="display: inline-flex; align-items: center; gap: 10px; min-height: 52px; padding: 0 26px; border-radius: 14px; background: #f59e0b; color: #1a1205; font-weight: 700; font-size: 18px; text-decoration: none">
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="M7 10l5 5 5-5"/><path d="M5 21h14"/></svg>
+Join the beta</a>
+<p style="margin: 0; font-size: 14px; color: #5b5b66">Coming soon to the App Store · iPad, iPhone and Mac · iPadOS 18, macOS 15 · AUv3 MIDI plugin included</p>
+</div>
+</div>
+
+<div style="flex: 1.5 1 520px; min-width: 0; position: relative; padding-bottom: 28px">
+<div style="background: #1c1c20; border-radius: 28px; padding: 14px; box-shadow: 0 30px 60px -30px rgba(17,17,20,.45)">
+<img src="img/ipad.png" alt="Tickwork on an iPad held sideways: header, pattern bank A to P, the chord line Dsus2 to Bb, five track rows and the Track tab of the inspector" style="display: block; width: 100%; height: auto; border-radius: 16px">
+</div>
+<div style="position: absolute; right: -8px; bottom: 0; width: 22%; min-width: 92px; background: #1c1c20; border-radius: 22px; padding: 7px; box-shadow: 0 20px 40px -20px rgba(17,17,20,.5)">
+<img src="img/iphone.png" alt="Tickwork on an iPhone held upright, with the bottom drawer at half height" style="display: block; width: 100%; height: auto; border-radius: 16px">
+</div>
+</div>
+</section>
+
+<section aria-label="Tickwork in numbers" style="border-top: 1px solid #ececef; border-bottom: 1px solid #ececef">
+<div style="max-width: 1200px; margin: 0 auto; padding: 28px 24px; box-sizing: border-box; display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 20px">
+<div><p style="margin: 0; font-size: 32px; font-weight: 700; letter-spacing: -0.02em">5</p><p style="margin: 0; font-size: 14px; color: #5b5b66">tracks: BASS, PAD, ARP, LEAD1, LEAD2</p></div>
+<div><p style="margin: 0; font-size: 32px; font-weight: 700; letter-spacing: -0.02em">16</p><p style="margin: 0; font-size: 14px; color: #5b5b66">patterns, up to 64 steps a track</p></div>
+<div><p style="margin: 0; font-size: 32px; font-weight: 700; letter-spacing: -0.02em">69</p><p style="margin: 0; font-size: 14px; color: #5b5b66">chord progression presets</p></div>
+<div><p style="margin: 0; font-size: 32px; font-weight: 700; letter-spacing: -0.02em">16</p><p style="margin: 0; font-size: 14px; color: #5b5b66">CC lanes, 12 shapes</p></div>
+<div><p style="margin: 0; font-size: 32px; font-weight: 700; letter-spacing: -0.02em">90</p><p style="margin: 0; font-size: 14px; color: #5b5b66">synth presets and 11 drum kits in the app</p></div>
+</div>
+</section>
+
+<section id="features" style="max-width: 1200px; margin: 0 auto; padding: 88px 24px; box-sizing: border-box; display: flex; flex-direction: column; gap: 36px">
+<div style="display: flex; flex-direction: column; gap: 10px; max-width: 640px">
+<h2 style="margin: 0; font-size: clamp(30px, 3.6vw, 42px); line-height: 1.1; letter-spacing: -0.03em">One chord line, five tracks that know where they are.</h2>
+<p style="margin: 0; color: #5b5b66">Pick a feature to see it on screen.</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 40px; align-items: flex-start">
+<div style="flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 4px">
+<button type="button" class="feat" data-i="0" aria-pressed="true" style="display:block;width:100%;text-align:left;font:inherit;cursor:pointer;padding:14px 18px;border-radius:14px;border:1px solid #e2e2e6;background:#f6f6f7;min-height:48px">
+<span style="display: block; font-size: 17px; font-weight: 650; color: #111114">Steps store degrees, not pitches</span>
+<span class="feat-body" style="display: block; margin-top: 6px; font-size: 15px; line-height: 1.5; color: #5b5b66">BASS and ARP take chord tones 1 to 7, LEADs take scale degrees, each also an octave below (−1 to −7). The note is worked out at play time from the key and the chord, so editing one chord re-harmonises every track. Nine modes, twelve keys.</span>
+</button>
+<button type="button" class="feat" data-i="1" aria-pressed="false" style="display:block;width:100%;text-align:left;font:inherit;cursor:pointer;padding:14px 18px;border-radius:14px;border:1px solid transparent;background:transparent;min-height:48px">
+<span style="display: block; font-size: 17px; font-weight: 650; color: #111114">A chord line that drives the pattern</span>
+<span class="feat-body" style="display: none; margin-top: 6px; font-size: 15px; line-height: 1.5; color: #5b5b66">Pick diatonic chords, add 7th, sus2 or sus4 and inversions, or start from 69 progression presets or Random. The PAD voices each chord close to the last one. Resolution from 4 bars to a sixteenth per cell, up to 64 cells.</span>
+</button>
+<button type="button" class="feat" data-i="2" aria-pressed="false" style="display:block;width:100%;text-align:left;font:inherit;cursor:pointer;padding:14px 18px;border-radius:14px;border:1px solid transparent;background:transparent;min-height:48px">
+<span style="display: block; font-size: 17px; font-weight: 650; color: #111114">Song: chains of patterns</span>
+<span class="feat-body" style="display: none; margin-top: 6px; font-size: 15px; line-height: 1.5; color: #5b5b66">Up to 64 chains of up to 64 entries, each with its own transpose, mutes and Plays. Launch a chain while playing and it waits for the end of the round, so the beat never breaks.</span>
+</button>
+<button type="button" class="feat" data-i="3" aria-pressed="false" style="display:block;width:100%;text-align:left;font:inherit;cursor:pointer;padding:14px 18px;border-radius:14px;border:1px solid transparent;background:transparent;min-height:48px">
+<span style="display: block; font-size: 17px; font-weight: 650; color: #111114">Perform: shift the harmony live</span>
+<span class="feat-body" style="display: none; margin-top: 6px; font-size: 15px; line-height: 1.5; color: #5b5b66">Live shift moves the chords by scale degrees, Chord shift turns the progression left or right. Both land at the next entry, on every pattern that plays; Keep in place holds the tracks you choose. Freeze writes the result into the pattern.</span>
+</button>
+<button type="button" class="feat" data-i="4" aria-pressed="false" style="display:block;width:100%;text-align:left;font:inherit;cursor:pointer;padding:14px 18px;border-radius:14px;border:1px solid transparent;background:transparent;min-height:48px">
+<span style="display: block; font-size: 17px; font-weight: 650; color: #111114">CC lanes</span>
+<span class="feat-body" style="display: none; margin-top: 6px; font-size: 15px; line-height: 1.5; color: #5b5b66">Up to 16 lanes of continuous control, 12 shapes, from 1 beat to 32 bars, on one or more channels. Only changes are sent. Send learn makes MIDI learn in your synth a one-tap job.</span>
+</button>
+<button type="button" class="feat" data-i="5" aria-pressed="false" style="display:block;width:100%;text-align:left;font:inherit;cursor:pointer;padding:14px 18px;border-radius:14px;border:1px solid transparent;background:transparent;min-height:48px">
+<span style="display: block; font-size: 17px; font-weight: 650; color: #111114">Sound in the app, when you want it</span>
+<span class="feat-body" style="display: none; margin-top: 6px; font-size: 15px; line-height: 1.5; color: #5b5b66">No synth around? The app has its own: six voice types, 90 presets (18 per track), a drum voice with 11 kits, reverb, delay, a master section, and Rec to 24-bit WAV with dry stems. App only: the plugin stays MIDI.</span>
+</button>
+</div>
+<figure style="flex: 2 1 520px; min-width: 0; margin: 0; display: flex; flex-direction: column; gap: 12px">
+<div style="background: #0b0b0d; border-radius: 22px; padding: 12px; aspect-ratio: 1.44; display: flex; align-items: center; justify-content: center; box-sizing: border-box; overflow: hidden">
+<img id="feat-img" src="img/step.png" alt="The Step tab of a LEAD step: the octave-below keys −1 to −7 and the degree keys 1 to 7" style="display: block; max-width: 100%; max-height: 100%; object-fit: contain; border-radius: 12px">
+</div>
+<figcaption id="feat-cap" style="font-size: 14px; color: #5b5b66">The Step tab: fourteen keys, low to high, an octave on one line.</figcaption>
+</figure>
+</div>
+</section>
+
+<section id="platforms" style="background: #f6f6f7">
+<div style="max-width: 1200px; margin: 0 auto; padding: 88px 24px; box-sizing: border-box; display: flex; flex-direction: column; gap: 36px">
+<div style="display: flex; flex-direction: column; gap: 10px; max-width: 640px">
+<h2 style="margin: 0; font-size: clamp(30px, 3.6vw, 42px); line-height: 1.1; letter-spacing: -0.03em">An app on its own, or a plugin in your host.</h2>
+<p style="margin: 0; color: #5b5b66">Same screen everywhere. The layout follows the window: iPad, Split View, iPhone upright or sideways, a Mac window or a plugin panel.</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 28px">
+<div style="display: flex; flex-direction: column; gap: 8px">
+<h3 style="margin: 0; font-size: 19px; letter-spacing: -0.01em">AUv3 plugin</h3>
+<p style="margin: 0; font-size: 15px; color: #5b5b66">A MIDI processor (aumi) for AUM, Drambo and other hosts that load MIDI plugins. It follows the host transport and tempo and sends <b style="color: #111114">MIDI only</b>: one stream, one channel per track. The internal synths, drums and Rec are not in the plugin.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px">
+<h3 style="margin: 0; font-size: 19px; letter-spacing: -0.01em">The app on iPad</h3>
+<p style="margin: 0; font-size: 15px; color: #5b5b66">Its own clock, 20 to 300 BPM, a virtual MIDI source and seven output slots for hardware or other apps. Clock out at 24 PPQN, or follow an outside clock. Keeps running in the background next to your other apps.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px">
+<h3 style="margin: 0; font-size: 19px; letter-spacing: -0.01em">iPhone</h3>
+<p style="margin: 0; font-size: 15px; color: #5b5b66">Every function, in pages of 8 steps with a map of the whole pattern when held upright, or 16 steps with a side drawer when held sideways.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px">
+<h3 style="margin: 0; font-size: 19px; letter-spacing: -0.01em">Mac</h3>
+<p style="margin: 0; font-size: 15px; color: #5b5b66">Built with Mac Catalyst for macOS 15, so the plugin also shows up in Mac hosts that list iOS-style plugins, such as Drambo for Mac. Keyboard shortcuts for steps, patterns and undo.</p>
+</div>
+</div>
+<div style="background: #1c1c20; border-radius: 22px; padding: 10px; max-width: 760px">
+<img src="img/iphone-landscape.png" alt="Tickwork on an iPhone held sideways: 16 steps with the inspector open in the side drawer" style="display: block; width: 100%; height: auto; border-radius: 14px">
+</div>
+</div>
+</section>
+
+<section id="faq" style="max-width: 860px; margin: 0 auto; padding: 88px 24px; box-sizing: border-box; display: flex; flex-direction: column; gap: 28px">
+<h2 style="margin: 0; font-size: clamp(30px, 3.6vw, 42px); line-height: 1.1; letter-spacing: -0.03em">Questions</h2>
+<div style="display: flex; flex-direction: column">
+<div style="padding: 20px 0; border-top: 1px solid #ececef"><h3 style="margin: 0 0 6px; font-size: 18px">Does the plugin make sound?</h3><p style="margin: 0; font-size: 15px; color: #5b5b66">No. The AUv3 sends MIDI only; route it to any instrument in your host. The standalone app adds internal synths (synth, mono, FM, AM, string, piano), a drum voice, effects and Rec to WAV with stems, as an extra.</p></div>
+<div style="padding: 20px 0; border-top: 1px solid #ececef"><h3 style="margin: 0 0 6px; font-size: 18px">How does it stay in time?</h3><p style="margin: 0; font-size: 15px; color: #5b5b66">In a host it reads the host's beat and tempo every block and plans notes 150 ms ahead. The app sends time-stamped MIDI 30 ms ahead, can send clock (Start, 24 pulses per quarter, Stop) or follow an outside clock on its own "Tickwork In" input.</p></div>
+<div style="padding: 20px 0; border-top: 1px solid #ececef"><h3 style="margin: 0 0 6px; font-size: 18px">Can I build a whole song?</h3><p style="margin: 0; font-size: 15px; color: #5b5b66">Yes. Chain patterns into up to 64 chains with transpose per entry, Plays and Chain loop. While playing, Live shift and Chord shift move the harmony at the next entry, and Freeze writes them into the pattern.</p></div>
+<div style="padding: 20px 0; border-top: 1px solid #ececef"><h3 style="margin: 0 0 6px; font-size: 18px">Can I take the music elsewhere?</h3><p style="margin: 0; font-size: 15px; color: #5b5b66">Export a standard MIDI file (type 1, 480 ticks per quarter, one track per part) or save the project as JSON. A Set keeps up to 64 projects, shared by the app and the plugin.</p></div>
+<div style="padding: 20px 0; border-top: 1px solid #ececef"><h3 style="margin: 0 0 6px; font-size: 18px">Can I control it from hardware?</h3><p style="margin: 0; font-size: 15px; color: #5b5b66">Yes. MIDI control on channel 16 (Program Change 0-15, CC 102-113, Song Select) steps through patterns and chains from a controller or another app. Program buttons send Bank Select, Program Change and Song Select to your synths.</p></div>
+<div style="padding: 20px 0; border-top: 1px solid #ececef; border-bottom: 1px solid #ececef"><h3 style="margin: 0 0 6px; font-size: 18px">What do I need?</h3><p style="margin: 0; font-size: 15px; color: #5b5b66">iPadOS or iOS 18 or later, or macOS 15 or later.</p></div>
+</div>
+</section>
+
+<section style="border-top: 1px solid #ececef">
+<div style="max-width: 1200px; margin: 0 auto; padding: 72px 24px; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px">
+<div style="display: flex; flex-direction: column; gap: 6px; flex: 1 1 360px">
+<h2 style="margin: 0; font-size: clamp(26px, 3vw, 34px); letter-spacing: -0.025em">Every button, every number, in the manual.</h2>
+<p style="margin: 0; color: #5b5b66; font-size: 15px">49 pages, from the first pattern to the MIDI it sends. Built into the app: tap Help.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px; align-items: flex-start">
+<a href="mailto:redrats.ch@gmail.com?subject=Tickwork%20beta" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 26px; border-radius: 14px; background: #f59e0b; color: #1a1205; font-weight: 700; font-size: 18px; text-decoration: none">Join the beta</a>
+<p style="margin: 0; font-size: 14px; color: #5b5b66">Public TestFlight beta coming soon · iPadOS 18 · macOS 15</p>
+</div>
+</div>
+</section>
+
+<footer style="border-top: 1px solid #ececef">
+<div style="max-width: 1200px; margin: 0 auto; padding: 28px 24px 40px; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; font-size: 14px; color: #5b5b66">
+<span style="display: flex; align-items: center; gap: 10px">Made by
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 200" width="36" height="33" role="img" aria-label="Red Rats logo"><circle cx="66" cy="54" r="26" fill="#E5202F"/><circle cx="66" cy="54" r="14" fill="#FF9DB0"/><circle cx="154" cy="54" r="26" fill="#E5202F"/><circle cx="154" cy="54" r="14" fill="#FF9DB0"/><ellipse cx="110" cy="96" rx="62" ry="52" fill="#E5202F"/><circle cx="86" cy="92" r="13" fill="#fff" stroke="#3B1030" stroke-width="3"/><circle cx="91" cy="97" r="6" fill="#3B1030"/><circle cx="134" cy="92" r="13" fill="#fff" stroke="#3B1030" stroke-width="3"/><circle cx="139" cy="97" r="6" fill="#3B1030"/><path d="M68 72 L102 84" fill="none" stroke="#3B1030" stroke-width="6" stroke-linecap="round"/><path d="M152 72 L118 84" fill="none" stroke="#3B1030" stroke-width="6" stroke-linecap="round"/><ellipse cx="110" cy="120" rx="9" ry="7" fill="#FF6F8D"/><path d="M16 152 L204 126 L204 184 Q204 192 196 192 L24 192 Q16 192 16 184 Z" fill="#FFC93C" stroke="#B67A00" stroke-width="3" stroke-linejoin="round"/><ellipse cx="74" cy="142" rx="16" ry="11" fill="#E5202F" stroke="#B31925" stroke-width="3"/><ellipse cx="150" cy="134" rx="16" ry="11" fill="#E5202F" stroke="#B31925" stroke-width="3"/></svg>
+<b style="color: #111114">Red Rats</b></span>
+<span style="display: flex; flex-wrap: wrap; gap: 6px 20px"><a href="mailto:redrats.ch@gmail.com" style="color: #5b5b66">redrats.ch@gmail.com</a><a href="privacy/" style="color: #5b5b66">Privacy</a><span>Version 1.1.0</span></span>
+</div>
+</footer>
+</div>
+<script>
+(function(){
+  var data=[{"img": "img/step.png", "alt": "The Step tab of a LEAD step: the octave-below keys −1 to −7 and the degree keys 1 to 7", "caption": "The Step tab: fourteen keys, low to high, an octave on one line."}, {"img": "img/chords.png", "alt": "The Chords tab: progression, resolution, Double sequence, then degree, colour, octave and length of the selected chord", "caption": "The Chords tab, here as a plugin panel in a narrow host window."}, {"img": "img/song.png", "alt": "The wide layout with the Song strip: chains, each with a launch button, a name and entry tiles", "caption": "The Song strip under the grid on a wide Mac window."}, {"img": "img/perform.png", "alt": "The Perform tab with Live shift at +2 and Chord shift at +1; the chord line shows the written chords and the ones that sound", "caption": "Live shift +2 and Chord shift +1: the chord line shows what sounds."}, {"img": "img/cc.png", "alt": "The CC tab: name, curve, shape, length, range, phase, controller, channels and Send learn", "caption": "The CC tab and the CC strip under the grid."}, {"img": "img/audio.png", "alt": "The Audio tab and the Audio strip: five synth rows and the drums row", "caption": "The Audio tab, in the standalone app."}], rows=document.querySelectorAll('.feat'), img=document.getElementById('feat-img'), cap=document.getElementById('feat-cap');
+  function pick(n){
+    rows.forEach(function(b,i){var on=i===n;b.setAttribute('aria-pressed',on?'true':'false');
+      b.style.borderColor=on?'#e2e2e6':'transparent';b.style.background=on?'#f6f6f7':'transparent';
+      b.querySelector('.feat-body').style.display=on?'block':'none';});
+    img.src=data[n].img;img.alt=data[n].alt;cap.textContent=data[n].caption;
+  }
+  rows.forEach(function(b,i){b.addEventListener('click',function(){pick(i);});});
+})();
+</script>
 </body>
 </html>
