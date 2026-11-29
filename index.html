@@ -73,27 +73,32 @@ Join the beta</a>
 </button>
 <button type="button" class="feat" data-i="1" aria-pressed="false" style="display:block;width:100%;text-align:left;font:inherit;cursor:pointer;padding:14px 18px;border-radius:14px;border:1px solid transparent;background:transparent;min-height:48px">
 <span style="display: block; font-size: 17px; font-weight: 650; color: #111114">A chord line that drives the pattern</span>
-<span class="feat-body" style="display: none; margin-top: 6px; font-size: 15px; line-height: 1.5; color: #5b5b66">Pick diatonic chords, add 7th, sus2 or sus4 and inversions, or start from 69 progression presets or Random. The PAD voices each chord close to the last one. Resolution from 4 bars to a sixteenth per cell, up to 64 cells.</span>
+<span class="feat-body" style="display: none; margin-top: 6px; font-size: 15px; line-height: 1.5; color: #5b5b66">Pick diatonic chords, add 7th, sus2 or sus4 and inversions, or start from 69 progression presets or Random. The PAD voices each chord close to the last one.</span>
 </button>
 <button type="button" class="feat" data-i="2" aria-pressed="false" style="display:block;width:100%;text-align:left;font:inherit;cursor:pointer;padding:14px 18px;border-radius:14px;border:1px solid transparent;background:transparent;min-height:48px">
+<span style="display: block; font-size: 17px; font-weight: 650; color: #111114">Every line keeps its own time</span>
+<span class="feat-body" style="display: none; margin-top: 6px; font-size: 15px; line-height: 1.5; color: #5b5b66">The chord line and each of the five tracks have their own resolution. A chord cell lasts from a sixteenth to 4 bars, so a pattern runs 1 to 256 bars, and every pattern can be a different length. Tracks go from 4/1 to 1/32, triplets included, with 1 to 64 steps: BASS, PAD and ARP stay locked to the chords, the two LEADs run free for polymeters. Each step can then stretch with its own gate, up to 64 steps.</span>
+</button>
+<button type="button" class="feat" data-i="3" aria-pressed="false" style="display:block;width:100%;text-align:left;font:inherit;cursor:pointer;padding:14px 18px;border-radius:14px;border:1px solid transparent;background:transparent;min-height:48px">
 <span style="display: block; font-size: 17px; font-weight: 650; color: #111114">Song: chains of patterns</span>
 <span class="feat-body" style="display: none; margin-top: 6px; font-size: 15px; line-height: 1.5; color: #5b5b66">Up to 64 chains of up to 64 entries, each with its own transpose, mutes and Plays. Launch a chain while playing and it waits for the end of the round, so the beat never breaks.</span>
 </button>
-<button type="button" class="feat" data-i="3" aria-pressed="false" style="display:block;width:100%;text-align:left;font:inherit;cursor:pointer;padding:14px 18px;border-radius:14px;border:1px solid transparent;background:transparent;min-height:48px">
+<button type="button" class="feat" data-i="4" aria-pressed="false" style="display:block;width:100%;text-align:left;font:inherit;cursor:pointer;padding:14px 18px;border-radius:14px;border:1px solid transparent;background:transparent;min-height:48px">
 <span style="display: block; font-size: 17px; font-weight: 650; color: #111114">Perform: shift the harmony live</span>
 <span class="feat-body" style="display: none; margin-top: 6px; font-size: 15px; line-height: 1.5; color: #5b5b66">Live shift moves the chords by scale degrees, Chord shift turns the progression left or right. Both land at the next entry, on every pattern that plays; Keep in place holds the tracks you choose. Freeze writes the result into the pattern.</span>
 </button>
-<button type="button" class="feat" data-i="4" aria-pressed="false" style="display:block;width:100%;text-align:left;font:inherit;cursor:pointer;padding:14px 18px;border-radius:14px;border:1px solid transparent;background:transparent;min-height:48px">
+<button type="button" class="feat" data-i="5" aria-pressed="false" style="display:block;width:100%;text-align:left;font:inherit;cursor:pointer;padding:14px 18px;border-radius:14px;border:1px solid transparent;background:transparent;min-height:48px">
 <span style="display: block; font-size: 17px; font-weight: 650; color: #111114">CC lanes</span>
 <span class="feat-body" style="display: none; margin-top: 6px; font-size: 15px; line-height: 1.5; color: #5b5b66">Up to 16 lanes of continuous control, 12 shapes, from 1 beat to 32 bars, on one or more channels. Only changes are sent. Send learn makes MIDI learn in your synth a one-tap job.</span>
 </button>
-<button type="button" class="feat" data-i="5" aria-pressed="false" style="display:block;width:100%;text-align:left;font:inherit;cursor:pointer;padding:14px 18px;border-radius:14px;border:1px solid transparent;background:transparent;min-height:48px">
+<button type="button" class="feat" data-i="6" aria-pressed="false" style="display:block;width:100%;text-align:left;font:inherit;cursor:pointer;padding:14px 18px;border-radius:14px;border:1px solid transparent;background:transparent;min-height:48px">
 <span style="display: block; font-size: 17px; font-weight: 650; color: #111114">Sound in the app, when you want it</span>
 <span class="feat-body" style="display: none; margin-top: 6px; font-size: 15px; line-height: 1.5; color: #5b5b66">No synth around? The app has its own: six voice types, 90 presets (18 per track), a drum voice with 11 kits, reverb, delay, a master section, and Rec to 24-bit WAV with dry stems. App only: the plugin stays MIDI.</span>
 </button>
 </div>
 <figure style="flex: 2 1 520px; min-width: 0; margin: 0; display: flex; flex-direction: column; gap: 12px">
 <div style="background: #0b0b0d; border-radius: 22px; padding: 12px; aspect-ratio: 1.44; display: flex; align-items: center; justify-content: center; box-sizing: border-box; overflow: hidden">
+<div id="feat-diagram" role="img" aria-label="Four bars of one pattern, each line at its own resolution: chords one per bar, BASS in quarters, PAD in halves, ARP in sixteenths, LEAD1 in eighths looping every 7 steps, LEAD2 in eighth-note triplets" hidden style="width: 100%; flex-direction: column; gap: 7px; padding: 4px 6px; box-sizing: border-box"></div>
 <img id="feat-img" src="img/step.png" alt="The Step tab of a LEAD step: the octave-below keys −1 to −7 and the degree keys 1 to 7" style="display: block; max-width: 100%; max-height: 100%; object-fit: contain; border-radius: 12px">
 </div>
 <figcaption id="feat-cap" style="font-size: 14px; color: #5b5b66">The Step tab: fourteen keys, low to high, an octave on one line.</figcaption>
@@ -167,12 +172,37 @@ Join the beta</a>
 </div>
 <script>
 (function(){
-  var data=[{"img": "img/step.png", "alt": "The Step tab of a LEAD step: the octave-below keys −1 to −7 and the degree keys 1 to 7", "caption": "The Step tab: fourteen keys, low to high, an octave on one line."}, {"img": "img/chords.png", "alt": "The Chords tab: progression, resolution, Double sequence, then degree, colour, octave and length of the selected chord", "caption": "The Chords tab, here as a plugin panel in a narrow host window."}, {"img": "img/song.png", "alt": "The wide layout with the Song strip: chains, each with a launch button, a name and entry tiles", "caption": "The Song strip under the grid on a wide Mac window."}, {"img": "img/perform.png", "alt": "The Perform tab with Live shift at +2 and Chord shift at +1; the chord line shows the written chords and the ones that sound", "caption": "Live shift +2 and Chord shift +1: the chord line shows what sounds."}, {"img": "img/cc.png", "alt": "The CC tab: name, curve, shape, length, range, phase, controller, channels and Send learn", "caption": "The CC tab and the CC strip under the grid."}, {"img": "img/audio.png", "alt": "The Audio tab and the Audio strip: five synth rows and the drums row", "caption": "The Audio tab, in the standalone app."}], rows=document.querySelectorAll('.feat'), img=document.getElementById('feat-img'), cap=document.getElementById('feat-cap');
+  var data=[{"img": "img/step.png", "alt": "The Step tab of a LEAD step: the octave-below keys −1 to −7 and the degree keys 1 to 7", "caption": "The Step tab: fourteen keys, low to high, an octave on one line."}, {"img": "img/chords.png", "alt": "The Chords tab: progression, resolution, Double sequence, then degree, colour, octave and length of the selected chord", "caption": "The Chords tab, here as a plugin panel in a narrow host window."}, {"diagram": true, "caption": "Four bars of one pattern: chords in whole notes, ARP in sixteenths, LEAD2 in triplets. LEAD1 loops every 7 eighths and lands somewhere new in each bar."}, {"img": "img/song.png", "alt": "The wide layout with the Song strip: chains, each with a launch button, a name and entry tiles", "caption": "The Song strip under the grid on a wide Mac window."}, {"img": "img/perform.png", "alt": "The Perform tab with Live shift at +2 and Chord shift at +1; the chord line shows the written chords and the ones that sound", "caption": "Live shift +2 and Chord shift +1: the chord line shows what sounds."}, {"img": "img/cc.png", "alt": "The CC tab: name, curve, shape, length, range, phase, controller, channels and Send learn", "caption": "The CC tab and the CC strip under the grid."}, {"img": "img/audio.png", "alt": "The Audio tab and the Audio strip: five synth rows and the drums row", "caption": "The Audio tab, in the standalone app."}], rows=document.querySelectorAll('.feat'), img=document.getElementById('feat-img'), cap=document.getElementById('feat-cap');
+  var diag=document.getElementById('feat-diagram');
+  (function build(){
+    var U=192,spec=[
+      {name:'CHORDS',res:'1/1',color:'#c9c9d3',dur:48,n:4,chords:['I','VI','III','VII']},
+      {name:'BASS',res:'1/4',color:'#f59e0b',dur:12,n:16,pat:[1,0,1,1]},
+      {name:'PAD',res:'1/2',color:'#38bdf8',dur:24,n:8,pat:[1,0]},
+      {name:'ARP',res:'1/16',color:'#a3e635',dur:3,n:64,pat:[1,1,1,0]},
+      {name:'LEAD1',res:'1/8 \u00b7 7 steps',color:'#f472b6',dur:6,n:32,pat:[1,0,1,1,0,1,0],loop:7},
+      {name:'LEAD2',res:'1/8T',color:'#a78bfa',dur:4,n:48,pat:[1,0,0,1,0,0,1,0,1,0,0,0]}];
+    function el(tag,css,text){var e=document.createElement(tag);e.style.cssText=css;if(text)e.textContent=text;return e;}
+    var LAB='flex:none;width:74px;display:flex;flex-direction:column;line-height:1.15';
+    var ruler=el('div','display:flex;align-items:center');ruler.appendChild(el('span','flex:none;width:74px'));
+    var bars=el('div','flex:1 1 auto;min-width:0;display:flex');
+    for(var b=1;b<=4;b++)bars.appendChild(el('span','flex:1 1 0;border-left:1px solid #3a3a44;padding-left:5px;font-size:11px;color:#8b8b98;line-height:16px','Bar '+b));
+    ruler.appendChild(bars);diag.appendChild(ruler);
+    spec.forEach(function(s){
+      var row=el('div','display:flex;align-items:center'),lab=el('span',LAB);
+      lab.appendChild(el('span','font-size:11px;font-weight:700;letter-spacing:0.04em;color:'+s.color,s.name));
+      lab.appendChild(el('span','font-size:11px;color:#8b8b98',s.res));row.appendChild(lab);
+      var cells=el('div','flex:1 1 auto;min-width:0;display:flex');
+      for(var k=0;k<s.n;k++){var ch=!!s.chords,lit=ch||s.pat[k%s.pat.length]===1,start=s.loop&&k%s.loop===0;
+        cells.appendChild(el('span','display:block;flex:none;box-sizing:border-box;width:'+(s.dur/U*100)+'%;height:'+(ch?26:20)+'px;border-right:2px solid transparent;background-clip:padding-box;border-radius:4px;background-color:'+(ch?'#2a2a32':(lit?s.color:'#1d1d24'))+(start?';box-shadow:inset 0 0 0 2px #ffffff':'')+(ch?';color:#e6e6ea;font-size:12px;font-weight:700;line-height:26px;text-align:center':''),ch?s.chords[k]:''));}
+      row.appendChild(cells);diag.appendChild(row);});
+  })();
   function pick(n){
     rows.forEach(function(b,i){var on=i===n;b.setAttribute('aria-pressed',on?'true':'false');
       b.style.borderColor=on?'#e2e2e6':'transparent';b.style.background=on?'#f6f6f7':'transparent';
       b.querySelector('.feat-body').style.display=on?'block':'none';});
-    img.src=data[n].img;img.alt=data[n].alt;cap.textContent=data[n].caption;
+    var d=!!data[n].diagram;diag.hidden=!d;diag.style.display=d?'flex':'none';img.style.display=d?'none':'block';
+    if(!d){img.src=data[n].img;img.alt=data[n].alt;}cap.textContent=data[n].caption;
   }
   rows.forEach(function(b,i){b.addEventListener('click',function(){pick(i);});});
 })();
