@@ -10,6 +10,9 @@ body{margin:0}
 a{color:#111114}a:hover{color:#5b5b66}
 img{max-width:100%}
 .feat:focus-visible{outline:2px solid #f59e0b;outline-offset:2px}
+.plat{display:grid;grid-template-columns:minmax(0,1fr);gap:28px}
+@media (min-width:560px){.plat{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (min-width:1100px){.plat{grid-template-columns:repeat(4,minmax(0,1fr))}}
 </style>
 </head>
 <body>
@@ -111,7 +114,7 @@ Download on the App Store</a>
 <h2 style="margin: 0; font-size: clamp(30px, 3.6vw, 42px); line-height: 1.1; letter-spacing: -0.03em">An app on its own, or a plugin in your host.</h2>
 <p style="margin: 0; color: #5b5b66">Same screen everywhere. The layout follows the window: iPad, Split View, iPhone upright or sideways, a Mac window or a plugin panel.</p>
 </div>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 28px">
+<div class="plat">
 <div style="display: flex; flex-direction: column; gap: 8px">
 <h3 style="margin: 0; font-size: 19px; letter-spacing: -0.01em">AUv3 plugin</h3>
 <p style="margin: 0; font-size: 15px; color: #5b5b66">A MIDI processor (aumi) for AUM, Drambo and other hosts that load MIDI plugins. It follows the host transport and tempo and sends <b style="color: #111114">MIDI only</b>: one stream, one channel per track. The internal synths, drums and Rec are not in the plugin.</p>
@@ -129,7 +132,7 @@ Download on the App Store</a>
 <p style="margin: 0; font-size: 15px; color: #5b5b66">Built with Mac Catalyst for macOS 15, so the plugin also shows up in Mac hosts that list iOS-style plugins, such as Drambo for Mac. Keyboard shortcuts for steps, patterns and undo.</p>
 </div>
 </div>
-<div style="background: #1c1c20; border-radius: 22px; padding: 10px; max-width: 760px">
+<div style="background: #1c1c20; border-radius: 22px; padding: 10px; width: 100%; max-width: 860px; margin: 0 auto; box-sizing: border-box">
 <img src="img/iphone-landscape.png" alt="Tickwork on an iPhone held sideways: 16 steps with the inspector open in the side drawer" style="display: block; width: 100%; height: auto; border-radius: 14px">
 </div>
 </div>
